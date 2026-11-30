@@ -1,0 +1,56 @@
+## Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+## Virtualenv
+venv/
+.venv/
+
+## Flask / tooling
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+## Databases / local state
+*.sqlite3
+*.db
+instance/
+
+## Environment / secrets
+.env
+.env.*
+!.env.example
+
+## Keys / certificates (common secret file types)
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*serviceAccount*.json
+firebase*.json
+credentials*.json
+secrets*.json
+
+## Reports / generated artifacts
+Lets_Chat_Project_Report.docx
+*.docx
+*.pdf
+
+## OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+firebase-adminsdk*.json
+*.json
